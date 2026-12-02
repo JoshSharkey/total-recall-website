@@ -412,14 +412,13 @@
         {
           "id": "anthropic",
           "name": "Anthropic",
-          "what": "Claude is the mind your brain thinks with: it sorts your email, drafts replies, and files your to-dos.",
+          "what": "Claude is the mind your brain thinks with: it reads what comes in, pulls out people and facts, and files your to-dos.",
           "cost": "Pay for what you use, needs a card, typically a few dollars a month for one person.",
           "costKind": "usage",
           "signupUrl": "https://console.anthropic.com/settings/keys",
           "onlyIf": null,
           "because": [
             "Gmail memory",
-            "Email triage (labels, archive, reply drafts)",
             "Slack memory",
             "Nightly task filing"
           ]
@@ -465,8 +464,7 @@
           "because": [
             "Core brain (foundation)",
             "Google Drive sync",
-            "Gmail memory",
-            "Email triage (labels, archive, reply drafts)"
+            "Gmail memory"
           ]
         },
         {
@@ -566,14 +564,13 @@
         {
           "id": "anthropic",
           "name": "Anthropic",
-          "what": "Claude is the mind your brain thinks with: it sorts your email, drafts replies, and files your to-dos.",
+          "what": "Claude is the mind your brain thinks with: it reads what comes in, pulls out people and facts, and files your to-dos.",
           "cost": "Pay for what you use, needs a card, typically a few dollars a month for one person.",
           "costKind": "usage",
           "signupUrl": "https://console.anthropic.com/settings/keys",
           "onlyIf": null,
           "because": [
             "Gmail memory",
-            "Email triage (labels, archive, reply drafts)",
             "Slack memory",
             "Nightly task filing"
           ]
@@ -629,8 +626,7 @@
           "because": [
             "Core brain (foundation)",
             "Google Drive sync",
-            "Gmail memory",
-            "Email triage (labels, archive, reply drafts)"
+            "Gmail memory"
           ]
         },
         {
